@@ -72,7 +72,7 @@
 
 Everything profiled for 0xArchive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/0xarchive/](https://apis.io/providers/0xarchive/)** — or go straight to one of the APIs or properties below.
 
-### APIs (74)
+### APIs (81)
 
 - [0xArchive WebSocket API](https://apis.io/apis/0xarchive/0xarchive-websocket-api/) — Real-time subscriptions for supported Hyperliquid channels and historical replay for Hyperliquid and Lighter. Clients authenticate during the handshake with…
 - [0xArchive Hosted MCP](https://apis.io/apis/0xarchive/0xarchive-hosted-mcp/) — Read-only market-data discovery and retrieval for MCP clients. Hosted MCP uses client-managed OAuth and requires no 0xArchive API key.
@@ -148,16 +148,24 @@ Everything profiled for 0xArchive is published on APIs.io rather than in this re
 - [0xArchive Webhooks - Previews API](https://apis.io/apis/0xarchive/0xarchive-webhooks-previews-api/) — Evaluate a would-be subscription against history before creating it. Nothing is stored and no delivery is sent. Available on every plan, including Free.
 - [0xArchive Webhooks - Subscriptions API](https://apis.io/apis/0xarchive/0xarchive-webhooks-subscriptions-api/) — Rules: one event type and one configuration delivered to one endpoint, including the pause state a rule carries and the routes that clear it.
 - [0xArchive Webhooks - Watched Addresses API](https://apis.io/apis/0xarchive/0xarchive-webhooks-watched-addresses-api/) — Wallets that address scoped event types report on. Only a wallet on this list may be named in a subscription configuration.
+- [0xArchive Feedback API](https://apis.io/apis/0xarchive/0xarchive-feedback-api/) — Anonymous and signed-in product feedback submissions.
+- [0xArchive HIP-3 Builder Perps - Positioning API](https://apis.io/apis/0xarchive/0xarchive-hip-3-builder-perps-positioning-api/) — Every active HIP-3 perp over a trailing window in one response: open interest change, taker flow, liquidations and typical moves. Build, Pro, Scale and…
+- [0xArchive HIP-3 Builder Perps - Trade Intent API](https://apis.io/apis/0xarchive/0xarchive-hip-3-builder-perps-trade-intent-api/) — Why a HIP-3 market traded, per interval: volume by intent (opens, profit taken, stops, flips), market-maker volume, and the aggregate position and flow of…
+- [0xArchive Hyperliquid - Factors API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-factors-api/) — Hyperliquid core perpetual factors: every perp's momentum score at an hour, and the hourly returns of the long-short momentum factor. Build, Pro, Scale and…
+- [0xArchive Hyperliquid - Positioning API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-positioning-api/) — Every listed Hyperliquid core perp over a trailing window in one response: open interest change, taker flow, liquidations and typical moves. Build, Pro,…
+- [0xArchive Hyperliquid - Trade Intent API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-trade-intent-api/) — Why a Hyperliquid core market traded, per interval: volume by intent (opens, profit taken, stops, flips), market-maker volume, and the aggregate position…
+- [0xArchive Hyperliquid - USDC Flows API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-usdc-flows-api/) — USDC entering and leaving HyperCore: Arbitrum bridge deposits and withdrawals, and transfers to and from HyperEVM, as events and as totals per interval.…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
-- [0Xarchive Websocket Channels](https://apis.io/asyncapis/0xarchive/0xarchive-websocket-channels/)
+- [0Xarchive Webhooks](https://apis.io/asyncapis/0xarchive/0xarchive-webhooks/)
+- [0xArchive WebSocket API](https://apis.io/asyncapis/0xarchive/0xarchive-websocket-channels/)
 
 #### MCP servers (1)
 
@@ -165,7 +173,50 @@ Model Context Protocol servers that expose the API to agents.
 
 - [0xArchive MCP](https://apis.io/servers/0xarchive/0xarchive-mcp/)
 
-#### Overlays (55)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [0xArchive Agentic Access](https://apis.io/agentic-access/0xarchive/0xarchive-agentic-access/)
+
+#### JSON Schema (96)
+
+The data models the API reads and writes.
+
+- [ApiResponseAccountSummaryArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-account-summary-array/)
+- [ApiResponseBreadthSnapshot](https://apis.io/schemas/0xarchive/0xarchive-api-response-breadth-snapshot/)
+- [ApiResponseBreadthSnapshotArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-breadth-snapshot-array/)
+- [ApiResponseCandleArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-candle-array/)
+- [ApiResponseCoinFreshness](https://apis.io/schemas/0xarchive/0xarchive-api-response-coin-freshness/)
+- [ApiResponseCoinSummary](https://apis.io/schemas/0xarchive/0xarchive-api-response-coin-summary/)
+- [ApiResponseCvdBucketArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-cvd-bucket-array/)
+- [ApiResponseFullDepthL2OrderBook](https://apis.io/schemas/0xarchive/0xarchive-api-response-full-depth-l2-order-book/)
+- [ApiResponseFullDepthL2OrderBookArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-full-depth-l2-order-book-array/)
+- [ApiResponseFundingRate](https://apis.io/schemas/0xarchive/0xarchive-api-response-funding-rate/)
+- [ApiResponseFundingRateArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-funding-rate-array/)
+- [ApiResponseHip3Instrument](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip3-instrument/)
+- [ApiResponseHip3InstrumentArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip3-instrument-array/)
+- [ApiResponseHip3OracleDiscoveryBounds](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip3-oracle-discovery-bounds/)
+- [ApiResponseHip3OracleExternalPrice](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip3-oracle-external-price/)
+- [ApiResponseHip4OpenInterest](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-open-interest/)
+- [ApiResponseHip4OpenInterestArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-open-interest-array/)
+- [ApiResponseHip4Outcome](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-outcome/)
+- [ApiResponseHip4OutcomeAggregate](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-outcome-aggregate/)
+- [ApiResponseHip4OutcomeAggregateArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-outcome-aggregate-array/)
+- [ApiResponseHip4OutcomeArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-outcome-array/)
+- [ApiResponseHip4Question](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-question/)
+- [ApiResponseHip4QuestionArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-question-array/)
+- [ApiResponseInstrument](https://apis.io/schemas/0xarchive/0xarchive-api-response-instrument/)
+- [ApiResponseInstrumentArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-instrument-array/)
+- …and 71 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [0Xarchive Context](https://apis.io/jsonld/0xarchive/0xarchive-context/)
+
+#### Overlays (74)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
@@ -183,6 +234,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [0xArchive Hip 3 Builder Perps Oracle Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-oracle-api-phrasing-overlay/)
 - [0xArchive Hip 3 Builder Perps Order Book Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-order-book-api-phrasing-overlay/)
 - [0xArchive Hip 3 Builder Perps Orders Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-orders-api-phrasing-overlay/)
+- [0xArchive Hip 3 Builder Perps Positions Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-positions-api-phrasing-overlay/)
 - [0xArchive Hip 3 Builder Perps Trades Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-trades-api-phrasing-overlay/)
 - [0xArchive Hip 3 Builder Perps Wallets Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-builder-perps-wallets-api-phrasing-overlay/)
 - [0xArchive Hip 3 Liquidations Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-3-liquidations-api-phrasing-overlay/)
@@ -193,8 +245,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [0xArchive Hip 4 Outcomes Open Interest Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-4-outcomes-open-interest-api-phrasing-overlay/)
 - [0xArchive Hip 4 Outcomes Order Book Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-4-outcomes-order-book-api-phrasing-overlay/)
 - [0xArchive Hip 4 Outcomes Orders Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-4-outcomes-orders-api-phrasing-overlay/)
-- [0xArchive Hip 4 Outcomes Outcomes Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-4-outcomes-outcomes-api-phrasing-overlay/)
-- …and 30 more published on APIs.io
+- …and 49 more published on APIs.io
 
 #### Governance rules (1)
 
@@ -256,18 +307,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 74.9** — exemplar · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 71.7** — exemplar · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 91.7 |
-| Contract quality | 67.1 |
-| Contract governance | 31.8 |
-| Operational transparency | 66.7 |
+| Contract quality | 63.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 71.1 |
 | Developer ergonomics | 85.7 |
-| Access clarity | 83.0 |
+| Access clarity | 76.3 |
 
-**Agent readiness 68.9** — agent-ready (gated down from agent-native)
+**Agent readiness 68.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -283,19 +334,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | yes |
 | Agent Skills | yes |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | partial |
+| Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | yes |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
 
 **Regulatory alignment 43.5** — Securities & Market Data
 
