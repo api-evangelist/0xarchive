@@ -72,7 +72,7 @@
 
 Everything profiled for 0xArchive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/0xarchive/](https://apis.io/providers/0xarchive/)** — or go straight to one of the APIs or properties below.
 
-### APIs (81)
+### APIs (82)
 
 - [0xArchive WebSocket API](https://apis.io/apis/0xarchive/0xarchive-websocket-api/) — Real-time subscriptions for supported Hyperliquid channels and historical replay for Hyperliquid and Lighter. Clients authenticate during the handshake with…
 - [0xArchive Hosted MCP](https://apis.io/apis/0xarchive/0xarchive-hosted-mcp/) — Read-only market-data discovery and retrieval for MCP clients. Hosted MCP uses client-managed OAuth and requires no 0xArchive API key.
@@ -155,15 +155,17 @@ Everything profiled for 0xArchive is published on APIs.io rather than in this re
 - [0xArchive Hyperliquid - Positioning API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-positioning-api/) — Every listed Hyperliquid core perp over a trailing window in one response: open interest change, taker flow, liquidations and typical moves. Build, Pro,…
 - [0xArchive Hyperliquid - Trade Intent API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-trade-intent-api/) — Why a Hyperliquid core market traded, per interval: volume by intent (opens, profit taken, stops, flips), market-maker volume, and the aggregate position…
 - [0xArchive Hyperliquid - USDC Flows API](https://apis.io/apis/0xarchive/0xarchive-hyperliquid-usdc-flows-api/) — USDC entering and leaving HyperCore: Arbitrum bridge deposits and withdrawals, and transfers to and from HyperEVM, as events and as totals per interval.…
+- [0xArchive Sports Odds API](https://apis.io/apis/0xarchive/0xarchive-sports-odds-api/) — Main-line sports odds (moneyline, spread and total) for canonical events matched across venues, with each venue's own price, its implied probability,…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (2)
+#### AsyncAPI (3)
 
 Event-driven and webhook contracts.
 
+- [0xArchive WebSocket API](https://apis.io/asyncapis/0xarchive/0xarchive-asyncapi/)
 - [0Xarchive Webhooks](https://apis.io/asyncapis/0xarchive/0xarchive-webhooks/)
 - [0xArchive WebSocket API](https://apis.io/asyncapis/0xarchive/0xarchive-websocket-channels/)
 
@@ -247,12 +249,6 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [0xArchive Hip 4 Outcomes Orders Api Phrasing Overlay](https://apis.io/overlays/0xarchive/0xarchive-hip-4-outcomes-orders-api-phrasing-overlay/)
 - …and 49 more published on APIs.io
 
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [0xArchive API Rules](https://apis.io/rules/0xarchive/0xarchive-rules/)
-
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -307,18 +303,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 71.7** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 75.0** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 91.7 |
-| Contract quality | 63.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 71.1 |
+| Contract quality | 67.5 |
+| Contract governance | 31.8 |
+| Operational transparency | 66.7 |
 | Developer ergonomics | 85.7 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 68.7** — agent-ready (gated down from agent-native)
+**Agent readiness 68.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -331,18 +327,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | paginated |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | yes |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 43.5** — Securities & Market Data
 
