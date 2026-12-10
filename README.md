@@ -181,7 +181,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [0xArchive Agentic Access](https://apis.io/agentic-access/0xarchive/0xarchive-agentic-access/)
 
-#### JSON Schema (96)
+#### JSON Schema (102)
 
 The data models the API reads and writes.
 
@@ -210,7 +210,7 @@ The data models the API reads and writes.
 - [ApiResponseHip4QuestionArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-hip4-question-array/)
 - [ApiResponseInstrument](https://apis.io/schemas/0xarchive/0xarchive-api-response-instrument/)
 - [ApiResponseInstrumentArray](https://apis.io/schemas/0xarchive/0xarchive-api-response-instrument-array/)
-- …and 71 more published on APIs.io
+- …and 77 more published on APIs.io
 
 #### JSON-LD (1)
 
